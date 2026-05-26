@@ -13,7 +13,7 @@ public class Customer {
 
 
 
-    Customer() {
+    public Customer() {
         System.out.println("THe Customer details is:");
         id = 48;
         name = "Sandeep";

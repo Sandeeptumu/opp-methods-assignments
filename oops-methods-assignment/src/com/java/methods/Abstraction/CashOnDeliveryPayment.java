@@ -12,5 +12,4 @@ public class CashOnDeliveryPayment extends Payment{
         System.out.println("Payment done using cash on delivery");
         return true;
     }
-
 }

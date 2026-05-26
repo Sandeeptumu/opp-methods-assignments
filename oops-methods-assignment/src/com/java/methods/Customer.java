@@ -56,4 +56,5 @@ public class Customer {
     static String customerAddress = "Ecil,Hyderabad";
     static String customerPhoneNumber= "80085835522";
     static String customerEmail = "tumusandeep0001@gmail.com";
+    
 }

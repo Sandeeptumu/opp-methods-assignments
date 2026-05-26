@@ -46,6 +46,5 @@ public class CustomerSet {
         customers.add(customer4);
         System.out.println(customers);
         System.out.println(customers.size());
-
     }
 }

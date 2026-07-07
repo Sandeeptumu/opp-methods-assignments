@@ -30,5 +30,7 @@ public class functionalInterfaces {
             System.out.println("email: " + customer.getEmail());
         };
          printCustomer.accept(customer);
+
+
     }
 }

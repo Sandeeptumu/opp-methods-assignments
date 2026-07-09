@@ -10,6 +10,7 @@ public class Main {
         product1.displayDetails();
 
         Laptop laptop = new Laptop();
+
         System.out.println(laptop.id);
         System.out.println(laptop.graphicCard);
 
